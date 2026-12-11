@@ -11,7 +11,6 @@
 <body>
   <div class="site-topbar">
     <a href="#" class="site-logo" aria-label="Silvanusproject Home">
-      <!-- Sostituisci con il tuo file logo reale (es. images/logo-silvanus.svg) quando pronto -->
       <img src="img/silvanusproject-logo.svg" alt="Silvanusproject logo">
     </a>
 
@@ -24,18 +23,17 @@
     </nav>
   </div>
 
-<header class="hero-silvanus">
-  <div class="hero-content">
-    <h1>Trained crews for steep vineyards.</h1>
-    <p class="hero-subtitle">
-      Reliable fieldwork, slope-based cost estimates, and shared equipment for heroic winegrowers.
-    </p>
-    <a href="#contact" class="hero-cta">Discover our project</a>
-  </div>
-</header>
-</body>
+  <header class="hero-silvanus">
+    <div class="hero-content">
+      <h1>Trained crews for steep vineyards.</h1>
+      <p class="hero-subtitle">
+        Reliable fieldwork, slope-based cost estimates, and shared equipment for heroic winegrowers.
+      </p>
+      <a href="#contact" class="hero-cta">Discover our project</a>
+    </div>
+  </header>
 
-<!-- Second section: articles and in-depth features on ‘heroic’ viticulture -->
+  <!-- Second section: articles -->
 
   <section class="articles-section" aria-labelledby="articles-heading">
     <div class="articles-container">
@@ -45,6 +43,7 @@
       </p>
 
       <div class="articles-flex">
+        
         <!-- Card 1 -->
         <article class="article-card">
           <img src="img/article1.jpg" alt="Terraced hillside vineyards">
@@ -91,24 +90,105 @@
   </section>
 
   <section id="objective" class="objective-section">
-  <div class="objective-container">
-    
-    <!-- Colonna sinistra: immagine -->
-    <div class="objective-image">
-      <img src="img/objective.jpg" alt="People collaborating in a small local business">
+    <div class="objective-container">
+      <div class="objective-image">
+        <img src="img/objective.jpg" alt="People collaborating in a small local business">
+      </div>
+
+      <div class="objective-content">
+        <h2>Our Goal</h2>
+        <p>
+          Two words unite us all, from the hills to the mountains: <strong>human support</strong>. Together, we are committed to providing skilled workforce to small businesses seeking <strong>operational flexibility</strong> without compromising on the quality that sets them apart, so that the unique flavour and simplicity of tradition are not lost.
+          Beyond the figures, we combine modern tools with the solidity and <strong>reliability</strong> of the past.
+        </p>
+        <a href="#contact" class="btn-objective">LEARN MORE</a>
+      </div>
     </div>
+  </section>
 
-    <!-- Colonna destra: titolo, value proposition e bottone -->
-    <div class="objective-content">
-      <h2>Our Goal</h2>
-      <p>
-        Two words unite us all, from the hills to the mountains: <strong>human support</strong>. Together, we are committed to providing skilled workforce to small businesses seeking <strong>operational flexibility</strong> without compromising on the quality that sets them apart, so that the unique flavour and simplicity of tradition are not lost. 
-Beyond the figures, we combine modern tools with the solidity and <strong>reliability</strong> of the past.
-      </p>
-      <a href="#contact" class="btn-objective">LEARN MORE</a>
+  <footer class="site-footer">
+    <div class="footer-container">
+
+      <div class="footer-left">
+        <div class="footer-links-wrapper">
+          <div class="footer-company">
+            <h3>Company</h3>
+            <ul class="footer-list">
+              <li><a href="#">About us</a></li>
+              <li><a href="#">Happy customers</a></li>
+              <li><a href="#">Travel blogs</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-contacts">
+            <h3>Contacts</h3>
+            <ul class="footer-list">
+              <li>Via delle Vigne Alte, 18</li>
+              <li>Valdobbiadene (TV)</li>
+              <li>Italia</li>
+              <li>+39 000 000 0000</li>
+              <li>info@silvanusproject.example.com</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Logo + Social aligned at the bottom -->
+        <div class="footer-bottom-row">
+          <div class="footer-logo">
+            <img src="img/silvanusproject-logo.svg" alt="Silvanus Project Logo">
+          </div>
+
+          <div class="footer-social">
+            <h3>Follow us on social media</h3>
+            <div class="social-icons">
+              <a href="#" aria-label="Instagram">IG</a>
+              <a href="#" aria-label="Facebook">FB</a>
+              <a href="#" aria-label="LinkedIn">IN</a>
+              <a href="#" aria-label="YouTube">YT</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-right">
+        <h3>request information</h3>
+        <form name="infoForm" onsubmit="return handleFormSubmit(event)">
+          <div class="form-row">
+            <input type="text" name="nome" placeholder="Nome" required>
+            <input type="text" name="cognome" placeholder="Cognome" required>
+          </div>
+          <input type="email" name="email" placeholder="Email" required>
+          <textarea name="messaggio" placeholder="Messaggio" rows="4" required></textarea>
+          <button type="submit">Send</button>
+        </form>
+        <p id="form-feedback"></p>
+      </div>
+
     </div>
+  </footer>
 
-  </div>
-</section>
+  <script>
+    function handleFormSubmit(event) {
+      event.preventDefault();
 
+      const form = document.forms["infoForm"];
+
+      const nome = form.elements["nome"].value.trim();
+      const cognome = form.elements["cognome"].value.trim();
+      const email = form.elements["email"].value.trim();
+      const messaggio = form.elements["messaggio"].value.trim();
+
+      if (nome === "" || cognome === "" || email === "" || messaggio === "") {
+        alert("Compila tutti i campi prima di inviare.");
+        return false;
+      }
+
+      document.getElementById("form-feedback").textContent =
+        "Grazie " + nome + " " + cognome + ", la tua richiesta è stata registrata.";
+      form.reset();
+
+      return false;
+    }
+  </script>
+</body>
 </html>

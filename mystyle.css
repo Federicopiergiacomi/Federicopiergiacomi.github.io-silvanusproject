@@ -50,7 +50,6 @@ body {
   color: var(--sil-accent);
 }
 
-/* 2. Heading hierarchy: clarity and visual rhythm */
 h1, h2, h3 {
   color: var(--sil-secondary);
   line-height: 1.25;
@@ -113,7 +112,7 @@ h1, h2, h3 {
   transform: translateY(-1px);
 }
 
-/* Second section: primary background with vertical spacing */
+/* Second section: articles */
 .articles-section {
   padding: 4.5rem 2rem;
   background-color: var(--sil-primary);
@@ -194,9 +193,10 @@ h1, h2, h3 {
   text-decoration: underline;
 }
 
-/* Terza sezione: Our Goal */
+/* Section 3: Our Goal */
+
 .objective-section {
-  background-color: #e6e4df; /* Sfondo beige/grigio caldo come nell'esempio */
+  background-color: #e6e4df; 
   padding: 80px 5%;
 }
 
@@ -204,12 +204,12 @@ h1, h2, h3 {
   max-width: 1200px;
   margin: 0 auto;
   display: flex;
-  align-items: center;       /* Centra verticalmente immagine e testo */
-  gap: 60px;                 /* Spazio tra immagine e colonna testo */
+  align-items: center;       
+  gap: 60px;                
 }
 
 .objective-image {
-  flex: 1;                   /* Occupa il 50% dello spazio */
+  flex: 1;                   
 }
 
 .objective-image img {
@@ -219,7 +219,7 @@ h1, h2, h3 {
 }
 
 .objective-content {
-  flex: 1;                   /* Occupa l'altro 50% dello spazio */
+  flex: 1;                   
 }
 
 .objective-content h2 {
@@ -245,14 +245,13 @@ h1, h2, h3 {
   font-size: 0.85rem;
   letter-spacing: 1px;
   padding: 18px 48px;
-  border-radius: 50px;       /* Crea la forma a pillola dell'esempio */
+  border-radius: 50px;       
 }
 
 .btn-objective:hover {
   background-color: #333333;
 }
 
-/* Adattamento per schermi piccoli (smartphone/tablet) */
 @media (max-width: 768px) {
   .objective-container {
     flex-direction: column;
@@ -261,5 +260,175 @@ h1, h2, h3 {
 
   .objective-content h2 {
     font-size: 2.2rem;
+  }
+}
+
+/* Footer */
+
+.site-footer {
+  background-color: var(--sil-accent);
+  color: #ffffff;
+  padding: 60px 5%;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-start;
+  gap: 50px;
+}
+
+.footer-left {
+  flex: 1;
+  min-width: 0;
+  border-right: 1px solid rgba(255, 255, 255, 0.35);
+  padding-right: 40px;
+}
+
+.footer-logo {
+  margin-top: 12px;
+  margin-left: -35px;
+}
+
+.footer-logo img {
+  height: 68px;
+  width: auto;
+}
+
+.footer-links-wrapper {
+  display: flex;
+  align-items: flex-start;
+  gap: 60px;
+}
+
+.footer-company h3,
+.footer-contacts h3 {
+  margin-top: 0;
+  font-size: 1rem;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  color: var(--sil-secondary);
+}
+
+.footer-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-list li {
+  margin-bottom: 8px;
+}
+
+.footer-list a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.footer-list a:hover {
+  text-decoration: underline;
+}
+
+.footer-right {
+  flex: 1;
+  min-width: 0;
+}
+
+.footer-right h3 {
+  margin-top: 0;
+  color: var(--sil-secondary);
+}
+
+.footer-right form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-row {
+  display: flex;
+  gap: 12px;
+}
+
+.form-row input {
+  flex: 1;
+  min-width: 0;
+}
+
+.footer-right input,
+.footer-right textarea {
+  padding: 12px 16px;
+  border-radius: 20px;
+  border: 1px solid #555555;
+  font-family: inherit;
+}
+
+.footer-right button {
+  padding: 10px 16px;
+  border-radius: 6px;
+  border: none;
+  background-color: var(--sil-primary);
+  color: var(--sil-ink);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Social media section below the two columns */
+
+.footer-bottom-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 75px;
+  margin-top: 48px;
+}
+
+.footer-social {
+  margin-top: 0px;
+  margin-left: 0px;
+}
+
+.footer-social h3 {
+  margin-top: 0;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  color: var(--sil-secondary);
+}
+
+.social-icons {
+  display: flex;
+  gap: 12px;
+}
+
+.social-icons a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid #ffffff;
+  border-radius: 8px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.social-icons a:hover {
+  background-color: #ffffff;
+  color: var(--sil-ink);
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+  }
+
+  .footer-left {
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+    padding-right: 0;
+    padding-bottom: 30px;
   }
 }
