@@ -193,3 +193,73 @@ h1, h2, h3 {
 .article-body a:focus-visible {
   text-decoration: underline;
 }
+
+/* Terza sezione: Our Goal */
+.objective-section {
+  background-color: #e6e4df; /* Sfondo beige/grigio caldo come nell'esempio */
+  padding: 80px 5%;
+}
+
+.objective-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;       /* Centra verticalmente immagine e testo */
+  gap: 60px;                 /* Spazio tra immagine e colonna testo */
+}
+
+.objective-image {
+  flex: 1;                   /* Occupa il 50% dello spazio */
+}
+
+.objective-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.objective-content {
+  flex: 1;                   /* Occupa l'altro 50% dello spazio */
+}
+
+.objective-content h2 {
+  font-size: 3rem;
+  font-weight: 400;
+  line-height: 1.1;
+  color: #111111;
+  margin-bottom: 24px;
+}
+
+.objective-content p {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: #222222;
+  margin-bottom: 36px;
+}
+
+.btn-objective {
+  display: inline-block;
+  background-color: #000000;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  padding: 18px 48px;
+  border-radius: 50px;       /* Crea la forma a pillola dell'esempio */
+}
+
+.btn-objective:hover {
+  background-color: #333333;
+}
+
+/* Adattamento per schermi piccoli (smartphone/tablet) */
+@media (max-width: 768px) {
+  .objective-container {
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .objective-content h2 {
+    font-size: 2.2rem;
+  }
+}
