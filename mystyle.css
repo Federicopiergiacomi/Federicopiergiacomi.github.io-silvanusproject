@@ -1,0 +1,77 @@
+:root {
+  --sil-primary: #EEF1EC;   
+  --sil-secondary: #1F4E3D; 
+  --sil-accent: #C85A17;    
+  --sil-ink: #18201C;       /* Dark, high-contrast main text */
+}
+
+/* 1. Set the tone and ensure overall readability */
+body {
+  margin: 0;
+  background-color: var(--sil-primary);
+  color: var(--sil-ink);
+  line-height: 1.6;
+}
+
+/* 2. Heading hierarchy: clarity and visual rhythm */
+h1, h2, h3 {
+  color: var(--sil-secondary);
+  line-height: 1.25;
+}
+
+/* 3. Structural block and action button: consistent with the 3-colour palette */
+.sil-panel {
+  background-color: var(--sil-secondary);
+  color: var(--sil-primary);
+  border-radius: 8px;
+}
+
+.sil-btn-accent {
+  background-color: var(--sil-accent);
+  color: #FFFFFF;
+  border: none;
+}
+
+/* Full-width hero container with a background image */
+.hero-silvanus {
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(rgba(24, 32, 28, 0.58), rgba(24, 32, 28, 0.58)),
+    url("img/hero-image.jpg") center / cover no-repeat;
+  color: var(--sil-primary); 
+  padding: 3rem 1.5rem;
+}
+
+.hero-content {
+  max-width: 680px;
+}
+
+.hero-silvanus h1 {
+  color: var(--sil-primary);
+  font-size: clamp(2.5rem, 6vw, 3.7rem);
+  margin: 0 0 1rem;
+}
+
+.hero-subtitle {
+  font-size: 1.5rem;
+  margin: 0 0 1.75rem;
+}
+
+.hero-cta {
+  display: inline-block;
+  background-color: var(--sil-accent); 
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: 600;
+  padding: 0.9rem 1.7rem;
+  border-radius: 6px;
+}
+
+.hero-cta:hover,
+.hero-cta:focus-visible {
+  background-color: #a84910; 
+  transform: translateY(-1px);
+}
